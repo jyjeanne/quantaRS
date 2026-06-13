@@ -1,0 +1,12 @@
+[package]
+name = "quantars-visualization"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+quantars-core.workspace = true
+quantars-tensor.workspace = true
+
+[dev-dependencies]
+ndarray.workspace = true

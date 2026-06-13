@@ -1,0 +1,36 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/quantars-core",
+    "crates/quantars-linalg",
+    "crates/quantars-tensor",
+    "crates/quantars-manybody",
+    "crates/quantars-open-system",
+    "crates/quantars-gpu",
+    "crates/quantars-distributed",
+    "crates/quantars-python",
+    "crates/quantars-wasm",
+    "crates/quantars-visualization",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+authors = ["QuantaRS Contributors"]
+
+[workspace.dependencies]
+quantars-core    = { path = "crates/quantars-core" }
+quantars-linalg  = { path = "crates/quantars-linalg" }
+quantars-tensor  = { path = "crates/quantars-tensor" }
+quantars-manybody = { path = "crates/quantars-manybody" }
+quantars-open-system = { path = "crates/quantars-open-system" }
+num-complex      = { version = "0.4", features = ["serde"] }
+ndarray          = { version = "0.16", features = ["rayon"] }
+rayon            = "1.10"
+thiserror        = "2"
+serde            = { version = "1", features = ["derive"] }
+serde_json       = "1"
+approx           = "0.5"
+rand             = "0.9"
+num-traits       = "0.2"

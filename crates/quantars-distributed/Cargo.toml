@@ -1,0 +1,16 @@
+[package]
+name = "quantars-distributed"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+quantars-core.workspace = true
+quantars-linalg.workspace = true
+quantars-tensor.workspace = true
+rayon.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+quantars-manybody.workspace = true

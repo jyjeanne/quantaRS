@@ -1,0 +1,24 @@
+[package]
+name = "quantars-python"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+# `quantars` is the importable Python module name.
+name = "quantars"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+quantars-core.workspace = true
+quantars-tensor.workspace = true
+quantars-manybody.workspace = true
+ndarray.workspace = true
+pyo3 = { version = "0.26", features = ["abi3-py39"], optional = true }
+
+[features]
+default = []
+# Build the PyO3 bindings (requires a Python ≥ 3.9 toolchain).
+python = ["dep:pyo3"]
+# For maturin wheel builds.
+extension-module = ["python", "pyo3/extension-module"]

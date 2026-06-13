@@ -1,0 +1,4 @@
+# getrandom 0.3 (pulled in via rand) needs an explicit JS backend opt-in when
+# compiling for the browser; see quantars-wasm.
+[target.wasm32-unknown-unknown]
+rustflags = ["--cfg", 'getrandom_backend="wasm_js"']
